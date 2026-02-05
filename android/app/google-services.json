@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "307768202278",
+    "project_id": "belajar-bahasa-daerah",
+    "storage_bucket": "belajar-bahasa-daerah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307768202278:android:e90d410428a62804a042e7",
+        "android_client_info": {
+          "package_name": "com.example.bahasa_daerah_indo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "307768202278-6k0b0opfm0h1u392l5qkdmgd8jkqabd1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bahasa_daerah_indo",
+            "certificate_hash": "483a2ff6d6160999221067580540289248231114"
+          }
+        },
+        {
+          "client_id": "307768202278-2bdchsaro8pqcd0nt70lnebdb7k0ntsd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBU1b_qxj3Jgobu1fCvhklXfLPpcpE2jB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "307768202278-2bdchsaro8pqcd0nt70lnebdb7k0ntsd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "307768202278-22hjesg5fbptm666t11erdeqgvjkpl78.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bahasaDaerahIndo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
